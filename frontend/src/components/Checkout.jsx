@@ -5,7 +5,7 @@ import { ArrowLeft, CheckCircle, CreditCard, DollarSign, MapPin, ShoppingCart } 
 import { useCart } from '../CartContext/CartContext'
 import axios from 'axios'
 import { errorStyle } from '../assets/dummystyles'
-const API_BASE='http://localhost:4000/api'
+const API_BASE='https://bookseller-backend.onrender.com/api'
 const IMG_BASE=API_BASE.replace('/api','');
 
 const Checkout = () => {

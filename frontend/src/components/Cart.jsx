@@ -4,7 +4,7 @@ import {ArrowRight, BookOpen, Minus, Plus, ShoppingBag,  Trash2 }from 'lucide-re
 import {useCart} from '../CartContext/CartContext'
 import {Link} from 'react-router-dom'
 import axios from 'axios'
-const API_BASE='http://localhost:4000/api'
+const API_BASE='https://bookseller-backend.onrender.com/api'
 const IMG_BASE=API_BASE.replace('/api','');
 
 const Cart = () => {

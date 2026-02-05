@@ -12,7 +12,7 @@ const VerifyPayment = () => {
 
   const session_id =searchParams.get('session_id');
   const token=localStorage.getItem('authToken');
-  const apiBase='http://localhost:4000'
+  const apiBase='https://bookseller-backend.onrender.com'
 
   useEffect(()=>{
     if(!session_id){

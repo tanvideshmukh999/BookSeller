@@ -53,7 +53,7 @@ const SignUp = () => {
         type:'info'
       });
       try {
-        const res=await fetch('http://localhost:4000/api/user/register',{
+        const res=await fetch('https://bookseller-backend.onrender.com/api/user/register',{
           method:'POST',
           headers:{
             "Content-Type":"application/json",

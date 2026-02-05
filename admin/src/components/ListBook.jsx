@@ -4,7 +4,7 @@ import { BookOpen, Filter, Trash2 } from 'lucide-react'
 import axios from 'axios'
 
 
-const API_BASE="http://localhost:4000";
+const API_BASE="https://bookseller-backend.onrender.com";
 
 const ListBook = () => {
     const[books,setBooks]=useState([]);
@@ -151,7 +151,7 @@ const ListBook = () => {
             <td className={styles.tableCell}>
              <div className='flex items-center'>
              {book.image && (
-              <img src={`http://localhost:4000${book.image}`} alt={book.title} className='h-10 w-8 object-cover rounded'/>
+              <img src={`https://bookseller-backend.onrender.com${book.image}`} alt={book.title} className='h-10 w-8 object-cover rounded'/>
              )}
              <div className='ml-4'>
               <div className={styles.bookTitle}>{book.title}</div>

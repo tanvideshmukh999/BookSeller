@@ -4,7 +4,7 @@ import { useLocation } from "react-router-dom"
 import {booksPageStyles as styles} from '../assets/dummystyles'
 import { useCart } from '../CartContext/CartContext'
 import axios from 'axios'
-const API_BASE='http://localhost:4000'
+const API_BASE='https://bookseller-backend.onrender.com'
 
 const Books = () => {
 

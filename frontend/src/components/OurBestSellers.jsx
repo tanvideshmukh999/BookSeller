@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight, Minus, Plus, ShoppingCart, Star } from 'luci
 import { bgColors, obsbooks } from '../assets/dummydata';
 import { useCart } from '../CartContext/CartContext';
 
-const API_BASE='http://localhost:4000'
+const API_BASE='https://bookseller-backend.onrender.com'
 
 const OurBestSellers = () => {
     const scrollRef=useRef(null);

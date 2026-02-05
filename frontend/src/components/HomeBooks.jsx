@@ -5,7 +5,7 @@ import { hbbooks } from '../assets/dummydata';
 import { ArrowRight, Minus, Plus, ShoppingCart, Star } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import axios from 'axios';
- const API_BASE='http://localhost:4000'
+ const API_BASE='https://bookseller-backend.onrender.com'
 
 const HomeBooks = () => {
 
