@@ -112,3 +112,20 @@ Admin can view all customer orders, track order status, and update delivery prog
 Displays full order summary with book items, shipping address, payment method, and order status.
 
 ![Order Details](screenshots/ViewDetails.PNG)
+
+---
+
+## ✅ Order Confirmation Page
+
+Confirms successful order placement and displays order summary with confirmation details.
+
+![Order Confirmation](screenshots/OrderConfirm.PNG)
+
+---
+
+## 💳 Stripe Online Payment
+
+Integrated Stripe checkout for secure card payments with automatic order confirmation.
+
+![Stripe Payment](screenshots/StripePayment.PNG)
+
